@@ -537,6 +537,7 @@ td {
     gap: 15px; /* Espaço entre a barra de pesquisa e o botão + */
     margin-bottom: 30px;
     width: 100%;
+    flex-wrap: wrap;
 }
 
 /* Remove a margem do container antigo pois a margem agora está na linha */
@@ -692,6 +693,14 @@ color: #f8213a;
     }
     .btn-buscar-vermelho {
         padding: 0 10px;
+    }
+    
+}
+
+@media (max-width: 400px) {
+    .lista-produtos {
+        justify-content: center;
+        width: 100%;
     }
 }
 
