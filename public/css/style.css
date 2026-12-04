@@ -686,7 +686,7 @@ color: #f8213a;
     background-color: #990000;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
     .cadastro-produto {
         width: 95%;
         margin: 20px auto;
@@ -703,15 +703,6 @@ color: #f8213a;
     .btn-buscar-vermelho {
         padding: 0 10px;
     }
-    
-}
-
-@media (max-width: 400px) {
-    .lista-produtos {
-        justify-content: center;
-        width: 100%;
-    }
-
     .cadastro-categoria .botoes-form {
         display: flex;
         justify-content: flex-end;
@@ -730,6 +721,25 @@ color: #f8213a;
         padding-top: 12px;
         flex-direction: column-reverse;
     }
+    .cadastro-movimentacao .botoes-form {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 25px;
+        border-top: 1px solid #777777;
+        padding-top: 12px;
+        flex-direction: column-reverse;
+    }
+}
+
+@media (max-width: 400px) {
+    .lista-produtos {
+        justify-content: center;
+        width: 100%;
+    }
+
+    
+    
 }
 
 /* Cadastro de produtos - Layout da segunda imagem */
