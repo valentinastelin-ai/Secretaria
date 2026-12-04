@@ -1,0 +1,52 @@
+<div class="estoque-header-topo">
+    <h1>Categorias</h1>
+
+    <h3>
+        <span style="color: black;">Olá, </span>
+        <span style="color: #c90000;"><%= usuarioLogado.usuario %></span>
+    </h3>
+</div>
+
+<div class="linha-pesquisa-e-adicionar">
+    <div class="estoque-search-container">
+        <form action="/categorias/pesquisar" method="post" class="form-pesquisa-expandida">
+            <input type="text" name="pesquisa" placeholder="Pesquisar categoria..." class="input-pesquisa-largo">
+            <button type="submit" class="btn-buscar-vermelho">Buscar</button>
+        </form>
+    </div>
+    <form action="/categorias/nova_categoria" method="get" style="margin: 0; display: flex;">
+        <button class="btn-mais-quadrado">&#43;</button>
+    </form>
+</div>
+<% if (mensagem) { %>
+    <p class="mensagem-alerta">
+        <%= mensagem %>
+    </p>
+<% } %>
+<div class="tabela-container">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% categorias.forEach(categoria => { %>
+                <tr>
+                    <td><%= categoria.id_categoria %></td>
+                    <td><%= categoria.nome %></td>
+                    <td>
+                        <form action="/categorias/alterar/<%= categoria.id_categoria %>" method="get" class="form-acoes">
+                            <button class="botao-acao editar">Editar</button>
+                        </form>
+                        <form action="/categorias/excluir/<%= categoria.id_categoria %>" method="post" class="form-acoes" onsubmit="return confirm ('Tem certeza que deseja excluir a categoria?');">
+                            <button class="botao-acao remover">Remover</button>
+                        </form>
+                    </td>
+                </tr>
+            <% }) %>
+        </tbody>
+    </table>
+</div>

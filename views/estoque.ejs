@@ -1,0 +1,42 @@
+<!-- 1. Título na parte de cima -->
+<div class="estoque-header-topo">
+    <h1>Estoque</h1>
+    <!-- Se futuramente quiser colocar o 'Olá, Claudinha' e o botão Sair, coloque aqui -->
+    <h3>
+        <span style="color: black;">Olá, </span>
+        <span style="color: #c90000;"><%= usuarioLogado.usuario %></span>
+    </h3>
+</div>
+
+<!-- 2. Barra de pesquisa larga em um container separado -->
+<div class="estoque-search-container">
+    <form action="/movimentacoes/pesquisar_estoque" method="post" class="form-pesquisa-expandida">
+        <input type="text" name="pesquisa" placeholder="Digite o nome do material (ex: Caneta, Sulfite...)" class="input-pesquisa-largo">
+        <button type="submit" class="btn-buscar-vermelho">Buscar</button>
+    </form>
+</div>
+<% if (mensagem) { %>
+    <p class="mensagem-alerta">
+        <%= mensagem %>
+    </p>
+<% } %>
+<div class="tabela-container">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Produto</th>
+                <th>Estoque</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% produtos.forEach(produto => { %>
+                <tr>
+                    <td><%= produto.id_produto %></td>
+                    <td><%= produto.nome %></td>
+                    <td><%= produto.estoque %></td>
+                </tr>
+            <% }) %>
+        </tbody>
+    </table>
+</div>

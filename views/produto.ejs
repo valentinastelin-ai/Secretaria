@@ -1,0 +1,108 @@
+<div class="estoque-header-topo">
+    <h1>Produtos</h1>    
+   
+    <h3>
+        <span style="color: black;">Olá, </span>
+        <span style="color: #c90000;"><%= usuarioLogado.usuario %></span>
+    </h3>
+</div>
+<div class="linha-pesquisa-e-adicionar">
+    <div class="estoque-search-container">
+        <form action="/produtos/pesquisar" method="post" class="form-pesquisa-expandida">
+            <input type="text" name="pesquisa" placeholder="Pesquisar item..." class="input-pesquisa-largo">
+            <button type="submit" class="btn-buscar-vermelho">Buscar</button>
+        </form>
+    </div>
+    <form action="/produtos/novo_produto" method="get" style="margin: 0; display: flex;">
+        <button class="btn-mais-quadrado">&#43;</button>
+    </form>
+</div>
+<% if (mensagem) { %>
+    <p class="mensagem-alerta">
+        <%= mensagem %>
+    </p>
+<% } %>
+
+
+
+<section class="lista-produtos">
+        <% produtos.forEach(produto => { %>
+            <article class="card">
+                <img class="imagem-produto" src="<%= produto.imagem %>">
+                <div class="card-conteudo">
+                    <div class="estoques">
+                        <span class="estoque-minimo">
+                            Mínimo: <%= produto.estoque_minimo %>
+                        </span>
+                        <span class="<%= produto.estoque <= produto.estoque_minimo ? 'estoque-baixo' : 'estoque-ok' %>">
+                            Atual: <%= produto.estoque %>
+                        </span>
+                    </div>
+                    <h3><%= produto.nome_produto %></h3>
+                    <p><b>Valor: </b><%= produto.valor %></p>
+                    <p><b>Dt.Vencimento: </b><% if (produto.data_vencimento) { %>
+                            <%= produto.data_vencimento %>
+                        <% } else { %>
+                            Sem Vencimento
+                        <% } %></p>
+                    <p><b>Categoria: </b> <%= produto.nome_categoria %></p>
+                    <p class="descricao">
+                        <%= produto.descricao %>
+                    </p>
+                    <div class="acoes">
+                        <a href="/produtos/alterar/<%= produto.id_produto %>" class="btn-editar">Editar</a>
+                        <form action="/produtos/excluir/<%= produto.id_produto %>" method="post" onsubmit="return confirm('Deseja remover este produto?')">
+                            <button type="submit" class="btn-remover">Remover</button>
+                        </form>
+                    </div>
+                </div>
+            </article>
+        <% }) %>
+    </section>
+
+
+
+<!-- <div class="tabela-container">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Estoque</th>
+                <th>Estoque Mínimo</th>
+                <th>Valor</th>
+                <th>Data de Vencimento</th>
+                <th>Imagem</th>
+                <th>Categoria</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% produtos.forEach(produto => { %>
+                <tr>
+                    <td><%= produto.id_produto %></td>
+                    <td><%= produto.nome_produto %></td>
+                    <td><%= produto.estoque %></td>
+                    <td><%= produto.estoque_minimo %></td>
+                    <td><%= produto.valor %></td>
+                    <td><% if (produto.data_vencimento) { %>
+                            <%= produto.data_vencimento %>
+                        <% } else { %>
+                            Sem Vencimento
+                        <% } %>
+                    </td>
+                    <td><img src="<%= produto.imagem %>" alt="Produto" class="imagem-produto-tabela"></td>
+                    <td><%= produto.nome_categoria %></td>
+                    <td>
+                        <form action="/produtos/alterar/<%= produto.id_produto %>" method="get" class="form-acoes">
+                            <button class="botao-acao editar">&#128393;</button>
+                        </form>
+                        <form action="/produtos/excluir/<%= produto.id_produto %>" method="post" class="form-acoes" onsubmit="return confirm('Tem certeza que deseja excluir este produto?');">
+                            <button class="botao-acao remover">&#128465;</button>
+                        </form>
+                    </td>
+                </tr>
+            <% }) %>
+        </tbody>
+    </table>
+</div> -->

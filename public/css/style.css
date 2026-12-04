@@ -1,0 +1,1240 @@
+/* Importa fontes para um estilo mais gamer e legível */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;700&display=swap');
+
+/* Estilos globais para a página */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+    min-height: 100vh;
+    display: flex;
+}
+
+/* Container principal para o layout da página */
+.container-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Estilos para o cabeçalho */
+.header-main {
+    background-color: #c90000;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    padding: 1rem;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+}
+
+.header-content {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Estilos para o menu de navegação */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.25rem;
+    color: #ffffff;
+    text-shadow: 2px 2px #000000;
+}
+
+.nav-logo img {
+    width: 4rem;
+    height: 4rem;
+    margin-right: 0.75rem;
+    border-radius: 9rem;
+}
+
+.logo-cadastro {
+    width: 7rem;
+    height: 7rem;    
+    border-radius: 9rem;
+background-color: #1d4ed8;
+
+    object-fit: cover;
+    display: block;
+
+
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1.5rem;
+}
+
+.nav-links li {
+    margin: 0;
+}
+
+.nav-link {
+    font-size: 1rem;
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: #111111;
+}
+
+/* Estilos para o título */
+h1 {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5rem;
+    color: #000000;
+    margin: 0;
+    flex-grow: 1;
+    text-align: center;
+}
+
+/* Estilos para o conteúdo principal */
+/* .main-content {
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    margin: 1.25rem auto;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    width: 90%;
+    max-width: 1000px;
+    box-sizing: border-box;
+    min-height: 100vh;
+} */
+.main-content {
+    background-color: transparent;
+    box-shadow: none;
+    margin: 1.25rem auto;
+    padding: 0 1rem;
+    width: 90%;
+    max-width: 1000px;
+    box-sizing: border-box;
+    min-height: 100vh;
+}
+
+/* Mensagem de alerta */
+.mensagem-alerta {
+    text-align: center;
+    font-weight: bold;
+    color: #c90000;
+}
+
+/* Estilos para o formulário de pesquisa */
+.form-pesquisa {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.input-pesquisa {
+    width: 100%;
+    padding: 0.5rem;
+    border: 2px solid #c90000;
+    border-radius: 0.375rem;
+    background-color: #ffffff;
+    color: #111111;
+    box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+.botao-pesquisa {
+    background-color: #ffffff;
+    color: #ffffff;
+    border: 2px solid #c90000;
+    border-radius: 0.375rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.botao-pesquisa:hover {
+    background-color: #c90000;
+}
+
+/* Estilos para a tabela */
+.tabela-container {
+    overflow-x: auto;
+}
+
+.tabela-container {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background-color: #c90000;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgb(0, 0, 0);
+}
+
+thead th {
+    font-family: 'Inter', sans-serif;
+    background-color: #c90000;
+    color: #ffffff;
+    padding: 1rem 0.75rem;
+    text-align: center;
+    border-bottom: 3px solid #999999;
+}
+
+tbody tr {
+    background-color: #ececec; /* Fundo cinza para TODAS as linhas */
+    transition: background-color 0.3s ease;
+}
+
+/*tbody tr:nth-child(even) {
+    background-color: #eeeeee;
+}*/
+
+tbody tr:hover {
+    background-color: #d1d1d1; /* Um cinza um pouco mais escuro ao passar o mouse */
+}
+
+td {
+    padding: 1rem 0.75rem;
+    border: none; /* Remove todas as bordas em formato de caixa */
+    border-bottom: 2px solid #b3b3b3; /* Cria apenas a linha horizontal na parte de baixo */
+    text-align: center; /* Alinha o texto à esquerda para acompanhar o cabeçalho */
+    color: #000000;
+}
+
+/* Imagem dos produtos na tabela */
+.imagem-produto-tabela {
+    width: 80px;
+    height: auto;
+}
+
+/* Estilos para os botões de ação na tabela */
+.form-acoes {
+    display: inline-block;
+    margin: 0 0.25rem;
+}
+
+.botao-acao {
+    font-size: 14px; /* Tamanho da fonte igual aos dos cards */
+    padding: 8px 16px; /* Ajuste do espaçamento interno */
+    border-radius: 7px; /* Mesmo arredondamento dos cards */
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-shadow: none; /* REMOVE a sombra preta que estava estragando o texto */
+    width: auto; /* Remove a largura fixa */
+    height: auto; /* Remove a altura fixa */
+    margin: 0 4px; /* Dá um pequeno respiro entre um botão e outro*/
+} 
+
+.botao-acao.editar {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #60a5fa;
+}
+
+.botao-acao.editar:hover {
+    background-color: #dbeafe; /* Hover suave igual ao do card */
+}
+
+.botao-acao.remover {
+   background-color: #fff1f2;
+    color: #be123c;
+    border: 1px solid #fecdd3;
+}
+
+.botao-acao.remover:hover {
+    background-color: #ffe4e6; /* Hover suave igual ao do card */
+}
+
+.botao-acao.botao-incluir {
+    background-color: #c90000;
+    color: #ffffff; /* Adicionado para garantir que o texto fique branco */
+    border: 1px solid #c90000;
+}
+
+.botao-acao.botao-incluir:hover {
+    background-color: #990000;
+}
+
+/* Estilos para a página de login/cadastro */
+.card-login {
+    padding: 2rem;
+    background-color: #ffffff;
+    border: 4px solid #c90000;
+    margin: auto;
+    border-radius: 0.5rem;
+}
+
+.card-title {
+    color: #000000;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.input-form {
+    padding: 0.5rem;
+    border: 2px solid #cccccc;
+    background-color: #ffffff;
+    color: #111111;
+    border-radius: 0.375rem;
+    box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+.botao-form {
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: 2px solid #d40000;
+    font-weight: bold;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+.botao-entrar {
+    background-color: #c90000;
+}
+
+.botao-entrar:hover {
+    background-color: #990000;
+}
+
+.botao-cadastrar {
+    background-color: #c90000;
+    color: #ffffff;
+}
+
+.botao-cadastrar:hover {
+    background-color: #fd1919;
+}
+
+
+.label {
+    color: #000000;
+}
+
+.link-claro {
+    color: #c90000;
+    text-decoration: underline;
+}
+
+/* Estilos para a página de produtos em formato de cards */
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.card-produto {
+    background-color: #ffffff;
+    border: 2px solid #c90000;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.2s ease-in-out;
+}
+
+.card-produto:hover {
+    transform: translateY(-5px);
+}
+
+.produto-imagem-container {
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.produto-imagem {
+    width: auto;
+    max-width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 0.375rem;
+}
+
+.produto-info {
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.produto-nome {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: #c90000;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.acoes-card {
+    display: flex;
+    justify-content: space-around;
+    gap: 0.5rem;
+}
+
+/* Estilos para o painel de dashboard */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.dashboard-card {
+    background-color: #ffffff;
+    border: 2px solid #c90000;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-card-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.25rem;
+    color: #c90000;
+    text-shadow: none;
+    margin-bottom: 0.5rem;
+}
+
+.dashboard-card-value {
+    font-family: 'Inter', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #111111;
+    text-shadow: none;
+}
+
+/* Título superior (Estoque) */
+.estoque-header-topo {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+    gap: 30px;
+}
+
+.estoque-header-topo h1 {
+    font-size: 26px;
+    font-weight: 900;
+    color: #000000;
+    text-align: left;
+    margin: 0;
+} 
+
+.estoque-header-topo a {
+    text-decoration: none;
+    background-color: #c90000;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+
+
+
+
+/* Container da nova barra de pesquisa parecida com a imagem */
+.estoque-search-container {
+    background-color: #ffffff;
+    border: 2px solid #e8e6e6; /* Borda azul clara igual a da foto */
+    border-radius: 8px;
+    padding: 8px; /* Espaço entre a borda azul e o campo de texto */
+    width: 100%;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Formulário expandido */
+.form-pesquisa-expandida {
+    display: flex;
+    width: 100%;
+    gap: 12px;
+}
+
+/* O campo de input que cresce sozinho */
+.input-pesquisa-largo {
+    flex: 1; /* Isso é o que faz a barra ficar gigante de ponta a ponta */
+    padding: 12px 16px;
+    font-size: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    color: #333333;
+    outline: none;
+}
+
+.input-pesquisa-largo::placeholder {
+    color: #b0b0b0; /* Cor cinza clarinha para o texto de exemplo */
+}
+
+/* Botão vermelho de Buscar */
+.btn-buscar-vermelho {
+    background-color: #c90000;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 15px;
+    border: none;
+    border-radius: 4px;
+    padding: 0 30px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-buscar-vermelho:hover {
+    background-color: #990000;
+}
+
+/* Container que coloca a pesquisa e o botão + na mesma linha */
+.linha-pesquisa-e-adicionar {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; /* Faz os dois terem a mesma altura */
+    gap: 15px; /* Espaço entre a barra de pesquisa e o botão + */
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+/* Remove a margem do container antigo pois a margem agora está na linha */
+.linha-pesquisa-e-adicionar .estoque-search-container {
+    margin-bottom: 0;
+    flex: 1; /* Faz a barra de pesquisa ocupar todo o espaço possível */
+}
+
+/* Estilo do novo botão + quadrado (como na imagem) */
+.btn-mais-quadrado {
+    background-color: #c90000;
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: bold;
+    border: 2px solid #d3d3d3;
+    border-radius: 10px;
+    aspect-ratio: 1 / 1;
+    width: 55px; /* Largura fixa */
+    height: 55px; /* Altura fixa igual à largura para garantir o quadrado */
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s ease;
+    padding: 0;
+    margin: auto 0; /* O segredo: centraliza o botão verticalmente! */
+}
+
+.btn-mais-quadrado:hover {
+    background-color: #990000;
+}
+.sair {
+color: #f8213a;
+}
+/* Cadastro de produtos - Novo visual */
+
+.cadastro-produto {
+    width: 770px;
+    max-width: 95%;
+    padding: 25px 20px 15px;
+    background-color: #ffffff;
+    border: 1px solid #777777;
+    border-top: 6px solid #c90000;
+    border-radius: 18px;
+    margin: 50px auto;
+    box-shadow: 0 2px 5px #888888;
+    box-sizing: border-box;
+}
+
+.cadastro-produto .card-title {
+    color: #000000;
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    font-weight: 900;
+    text-shadow: none;
+    border-bottom: 1px solid #777777;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.cadastro-produto .form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cadastro-produto .campo-completo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cadastro-produto .linha-form {
+    display: flex;
+    gap: 35px;
+}
+
+.cadastro-produto .campo {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cadastro-produto .label {
+    color: #000000;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.cadastro-produto .input-form {
+    width: 100%;
+    height: 54px;
+    padding: 10px;
+    border: 1px solid #bbbbbb;
+    background-color: #ffffff;
+    color: #111111;
+    border-radius: 9px;
+    box-shadow: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 19px;
+    box-sizing: border-box;
+}
+
+.cadastro-produto .botoes-form {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+    border-top: 1px solid #777777;
+    padding-top: 12px;
+}
+
+.cadastro-produto .link-cancelar {
+    background-color: #eeeeee;
+    color: #000000;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 20px;
+}
+
+.cadastro-produto .botao-salvar {
+    background-color: #c90000;
+    color: #ffffff;
+    border: none;
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cadastro-produto .botao-salvar:hover {
+    background-color: #990000;
+}
+
+@media (max-width: 600px) {
+    .cadastro-produto {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .cadastro-produto .linha-form {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cadastro-produto .card-title {
+        font-size: 27px;
+    }
+}
+
+/* Cadastro de produtos - Layout da segunda imagem */
+
+.cadastro-produto {
+    width: 775px;
+    max-width: 95%;
+    margin: 50px auto;
+    padding: 25px 20px 15px;
+    background: #fff;
+    border: 1px solid #777;
+    border-top: 6px solid #c90000;
+    border-radius: 18px;
+    box-shadow: 0 2px 5px #888;
+    box-sizing: border-box;
+}
+
+.cadastro-produto .card-title {
+    font-family: Arial, sans-serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: #000;
+    text-align: left;
+    border-bottom: 1px solid #777;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    text-shadow: none;
+}
+
+.cadastro-produto .form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.cadastro-produto .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+
+.cadastro-produto .linha-form {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.cadastro-produto .label {
+    color: #000;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.cadastro-produto .input-form {
+    width: 100%;
+    height: 54px;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    color: #111;
+    background: #fff;
+    border: 1px solid #bbb;
+    border-radius: 9px;
+    box-shadow: none;
+    box-sizing: border-box;
+}
+
+.cadastro-produto .botoes-form {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+    border-top: 1px solid #777;
+    padding-top: 12px;
+}
+
+.cadastro-produto .link-cancelar {
+    background: #eee;
+    color: #000;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 7px;
+    font-size: 23px;
+}
+
+.cadastro-produto .botao-salvar {
+    background: #e92323;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 7px;
+    font-size: 23px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .cadastro-produto .linha-form {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cadastro-produto .card-title {
+        font-size: 27px;
+    }
+}
+
+
+/* Cadastro de movimentação */
+
+.cadastro-movimentacao {
+    width: 775px;
+    max-width: 95%;
+    margin: 50px auto;
+    padding: 25px 20px 15px;
+    background-color: #ffffff;
+    border: 1px solid #777777;
+    border-top: 6px solid #c90000;
+    border-radius: 18px;
+    box-shadow: 0 2px 5px #888888;
+    box-sizing: border-box;
+}
+
+/* Título */
+
+.cadastro-movimentacao .card-title {
+    font-family: Arial, sans-serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: #000000;
+    text-align: left;
+    text-shadow: none;
+    border-bottom: 1px solid #777777;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+/* Formulário */
+
+.cadastro-movimentacao .form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Campos */
+
+.cadastro-movimentacao .campo-completo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.cadastro-movimentacao .linha-form {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.cadastro-movimentacao .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* Labels */
+
+.cadastro-movimentacao .label {
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000;
+}
+
+/* Inputs, selects e textarea */
+
+.cadastro-movimentacao .input-form {
+    width: 100%;
+    height: 54px;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    color: #111111;
+    background-color: #ffffff;
+    border: 1px solid #bbbbbb;
+    border-radius: 9px;
+    box-shadow: none;
+    box-sizing: border-box;
+}
+
+.cadastro-movimentacao textarea.input-form {
+    height: auto;
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* Botões */
+
+.cadastro-movimentacao .botoes-form {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+    border-top: 1px solid #777777;
+    padding-top: 12px;
+}
+
+.cadastro-movimentacao .link-cancelar {
+    background-color: #eeeeee;
+    color: #000000;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 7px;
+    font-size: 22px;
+}
+
+.cadastro-movimentacao .botao-salvar {
+    background-color: #c90000;
+    color: #ffffff;
+    border: none;
+    padding: 8px;
+    border-radius: 7px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cadastro-movimentacao .botao-salvar:hover {
+    background-color: #990000;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+    .cadastro-movimentacao {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .cadastro-movimentacao .linha-form {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cadastro-movimentacao .card-title {
+        font-size: 27px;
+    }
+}
+    
+.cadastro-usuario {
+    width: 665px;
+    max-width: 95%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.cadastro-usuario .card-title {
+    font-size: 36px;
+    color: #000;
+    text-align: center;
+    margin-bottom: 25px;
+    text-shadow: none;
+}
+
+.cadastro-usuario .form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    width: 100%;
+}
+
+.cadastro-usuario .campo-cadastro {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    border: 1px solid #ed2929;
+    border-radius: 8px;
+    padding: 0 10px;
+    gap: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cadastro-usuario .icone-cadastro {
+    font-size: 27px;
+    color: #111;
+}
+
+.cadastro-usuario .input-form {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    box-shadow: none;
+    font-size: 21px;
+    color: #111;
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+}
+
+.cadastro-usuario .input-form::placeholder {
+    color: #333;
+}
+
+.cadastro-usuario .botao-cadastrar {
+    width: 100%;
+    height: 50px;
+    margin-top: 25px;
+    background-color: #e52222;
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.cadastro-usuario .botao-cadastrar:hover {
+    background-color: #c90000;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .cadastro-usuario .card-title {
+        font-size: 27px;
+    }
+}
+
+nav a i {
+    margin-right: 8px;
+    font-size: 16px;
+    color: white;
+}
+
+
+/* Página de Login - Mesmo estilo do Cadastro de Usuário */
+
+.login-usuario {
+    width: 500px;
+    max-width: 95%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.login-usuario .logo-cadastro {
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.login-usuario .card-title {
+    font-size: 36px;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 25px;
+    text-shadow: none;
+}
+
+.login-usuario .form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    width: 100%;
+}
+
+.login-usuario .campo-cadastro {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    border: 1px solid #ed2929;
+    border-radius: 8px;
+    padding: 0 10px;
+    gap: 15px;
+}
+
+.login-usuario .icone-cadastro {
+    display: flex;
+    align-items: center;
+    color: #111111;
+}
+
+.login-usuario .input-form {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    box-shadow: none;
+    font-size: 21px;
+    color: #111111;
+}
+
+.login-usuario .input-form::placeholder {
+    color: #333333;
+}
+
+.login-usuario .botao-entrar {
+    width: 100%;
+    height: 50px;
+    margin-top: 25px;
+    background-color: #e52222;
+    color: #000000;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.login-usuario .botao-entrar:hover {
+    background-color: #c90000;
+    color: #ffffff;
+}
+
+.login-usuario .link-claro {
+    color: #c90000;
+    text-align: center;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+.login-usuario .mensagem-alerta {
+    color: #c90000;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .login-usuario .card-title {
+        font-size: 27px;
+    }
+}
+
+
+/* Layout das páginas de alterar usuário e categoria */
+
+.editar-cadastro {
+    width: 1035px;
+    max-width: 95%;
+    margin: 20px auto;
+    padding: 35px 40px;
+
+    background-color: #ffffff;
+    border: 4px solid #c90000;
+    border-radius: 15px;
+
+    box-shadow: none;
+    box-sizing: border-box;
+}
+
+/* Título */
+.editar-cadastro .card-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 30px;
+    font-weight: 900;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Formulário */
+.editar-cadastro .form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels */
+.editar-cadastro .label {
+    font-size: 20px;
+    color: #000000;
+    font-weight: normal;
+}
+
+/* Campos */
+.editar-cadastro .input-form {
+    width: 100%;
+    height: 44px;
+    padding: 10px;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #111111;
+
+    background-color: #ffffff;
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+
+    box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+}
+
+/* Botão */
+.editar-cadastro .botao-cadastrar {
+    width: 180px;
+    min-height: 50px;
+    margin-top: 15px;
+
+    background-color: #c90000;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.editar-cadastro .botao-cadastrar:hover {
+    background-color: #990000;
+}
+
+/* Link de voltar */
+.editar-cadastro .link-claro {
+    display: inline-block;
+    margin-top: 10px;
+    color: #c90000;
+    font-size: 18px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .editar-cadastro {
+        width: 95%;
+        padding: 25px 18px;
+        margin: 20px auto;
+    }
+
+    .editar-cadastro .card-title {
+        font-size: 25px;
+    }
+}

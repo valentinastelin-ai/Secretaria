@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+
+/* 1. MATA O MENU LATERAL DO SISTEMA E AS BORDAS BRANCAS À FORÇA */
+aside, .sidebar, #sidebar, .menu-lateral, .nav-lateral { 
+    display: none !important; 
+}
+
+main, .content, #content, body, html { 
+    margin: 0 !important; 
+    padding: 0 !important; 
+    width: 100% !important; 
+    max-width: 100% !important;
+    background-color: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* 2. BARRA SUPERIOR HORIZONTAL TRAVADA (NAVBAR) */
+.landing-header {
+    background-color: #d12323 !important;
+    color: #ffffff;
+    width: 100%;
+    height: 75px !important;
+    min-height: 75px !important;
+    max-height: 75px !important;
+    padding: 0 50px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+/* ÁREA DA LOGO (ESQUERDA) */
+.logo-area {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 12px !important;
+    width: auto !important;
+}
+
+.logo-area h2 {
+    font-size: 26px !important;
+    font-weight: 900 !important;
+    color: #ffffff !important;
+    margin: 0 !important;
+    letter-spacing: -0.5px;
+}
+
+.badge-sesi {
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+    padding: 2px 6px !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    border-radius: 4px !important;
+    color: #ffffff !important;
+}
+
+/* ÁREA DO MENU E BOTÃO (DIREITA) */
+.landing-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 25px !important;
+    width: auto !important;
+    flex: 0 0 auto !important; 
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.landing-nav a {
+    color: #ffffff;
+    text-decoration: none !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+    white-space: nowrap !important;
+    transition: opacity 0.2s;
+    flex: 0 0 auto !important;
+}
+
+.landing-nav a:hover {
+    opacity: 0.8;
+}
+
+.btn-login-nav {
+    background-color: #ffffff !important;
+    color: #d12323 !important;
+    padding: 8px 24px !important;
+    border-radius: 6px !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    display: inline-block !important;
+    width: auto !important;
+    height: auto !important;
+    line-height: normal !important;
+    transition: transform 0.2s;
+}
+
+
+
+.btn-login-nav:hover {
+    transform: scale(1.05);
+    opacity: 1 !important;
+}
+
+/* BANNER PRINCIPAL (HERO) */
+.hero-section {
+    background-color: #9e1b18;
+    color: #ffffff;
+    padding: 70px 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+    min-height: 400px;
+}
+
+.hero-texto {
+    max-width: 520px;
+}
+
+.hero-texto h1 {
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.hero-texto p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+    color: #f1f1f1;
+}
+
+.btn-amarelo {
+    background-color: #f39c12;
+    color: #000000;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.hero-card {
+    background-color: #b82520;
+    padding: 45px 35px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 360px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.hero-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.hero-card p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #f5f5f5;
+}
+
+/* SEÇÕES BRANCAS */
+.secao-branca {
+    padding: 70px 50px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.titulo-secao {
+    color: #d12323;
+    font-size: 26px;
+    font-weight: 900;
+    margin-bottom: 45px;
+}
+
+.cards-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.card-info {
+    background-color: #e2e6ea;
+    padding: 35px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.card-info .icone {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.card-info h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #111;
+}
+
+.card-info p {
+    font-size: 13px;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* SEÇÃO VERMELHA (CATEGORIAS) */
+.secao-vermelha {
+    background-color: #9e1b18;
+    color: #ffffff;
+    padding: 70px 50px;
+    text-align: center;
+}
+
+.titulo-secao-branco {
+    margin-bottom: 45px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.cards-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card-categoria {
+    background-color: #c02925;
+    padding: 25px 20px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card-categoria span {
+    font-size: 26px;
+}
+
+.card-categoria h4 {
+    color: #f1c40f;
+    margin: 12px 0 8px 0;
+    font-size: 16px;
+}
+
+.card-categoria p {
+    font-size: 12px;
+    color: #eeeeee;
+    line-height: 1.4;
+}
+
+/* FUNCIONALIDADES */
+.titulo-grande-vermelho {
+    color: #d12323;
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.subtitulo-cinza {
+    color: #777777;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+.caixa-lista {
+    background-color: #dcdde1;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 35px 45px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.caixa-lista ul {
+    list-style-position: inside;
+    color: #333333;
+    line-height: 2.2;
+    font-size: 16px;
+}
+
+/* RODAPÉ */
+.landing-footer {
+    background-color: #8b0000;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>TechStock Solutions</title>
+    <!--Indica o caminho do arquivo CSS-->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/layout.css">
+    <link rel="stylesheet" href="/css/layout_vertical.css">
+    <link rel="stylesheet" href="/css/cards.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="/img/logoEmpresaSecretaria.jpg" alt="Ícone de Armazém">
+            <div class="nome_area_empresa">
+                <span id="nome_empresa">TechStock</span>
+                <span id="area_empresa">Solutions</span>
+            </div>
+        </div>
+        <nav class="menu" id="menu">
+            <a href="/">☰ Home</a>
+            <a href="/usuarios/listar"><i class="bi bi-person-circle"></i> Usuários</a>
+            <a href="/produtos/listar">❖ Produtos</a>
+            <a href="/categorias/listar">⊞ Categorias</a>
+            <a href="/movimentacoes/listar_estoque">☑ Estoque</a>
+            <a href="/movimentacoes/listar">⇄ Movimentações</a>
+            <% if (typeof usuarioLogado !== 'undefined' && usuarioLogado) { %>
+                <a href="/logout" class="link-sair">↪ Sair</a>
+            <% } else { %>
+                <a href="/usuarios/login" class="link-sair">⍈ Login</a>
+            <% } %>
+        </nav>
+        <button class="botao-menu" onclick="alternarMenu()">
+            &#9776;
+        </button>
+        <div class="espaco"></div>
+    </header>
+
+    <div class="layout_conteudo">
+        <main class="main-content">
+            <%- body %>
+        </main>
+        <footer>
+            &copy; 2026 SESI / SENAI
+        </footer>
+    </div>
+
+    <script>
+        function alternarMenu() {
+            const menu = document.getElementById("menu");
+            menu.classList.toggle("aberto");
+        }
+    </script>
+    
+</body>
+</html>

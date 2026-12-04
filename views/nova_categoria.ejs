@@ -1,0 +1,18 @@
+<div class="card card-categoria">
+    <h1>Cadastrar Nova Categoria</h1>
+    <form action="/categorias/cadastro" method="post" class="form-categoria">
+        <div class="campo-categoria">
+            <label for="nome">Nome da Categoria</label>
+            <input type="text" id="nome" name="nome"
+                placeholder="Ex: Papelaria..." required>
+        </div>
+        <div class="botoes-categoria">
+            <a href="/categorias/listar" class="botao-cancelar">
+                Cancelar
+            </a>
+            <button type="submit" class="botao-salvar">
+                Salvar Categoria
+            </button>
+        </div>
+    </form>
+</div>
