@@ -102,6 +102,7 @@ nav a:hover {
         left: 60px;
         width: 140px;
         margin: 0;
+        height: 90vh;
         background: linear-gradient(180deg, #c90000, #c90000);
         z-index: 10;
     }

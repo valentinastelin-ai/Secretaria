@@ -15,13 +15,18 @@
             <h2>TeckStock</h2>
             <span class="badge-sesi">SESI-025</span>
         </div>
-        <nav class="landing-nav">
+        <nav class="landing-nav" id="menu-landing">
             <a href="#sobre">Sobre Nós</a>
             <a href="#categorias">Categorias</a>
             <a href="#funcionalidades">Funcionalidades</a>
             <a href="#contato">Contato</a>
             <a href="/usuarios/login" class="btn-login-nav">Login</a>
+            Menu
         </nav>
+        <div>Menu</div>
+        <!-- <button class="botao-menu-landing" onclick="alternarMenu()">
+            &#9776; Menu
+        </button> -->
     </header>
 
     <!-- 2. BANNER PRINCIPAL -->
@@ -104,6 +109,13 @@
     <footer id="contato" class="landing-footer">
         <p>&copy; 2026 TechStock Solutions - SESI-025. Todos os direitos reservados.</p>
     </footer>
+
+    <script>
+        function alternarMenu() {
+            const menu = document.getElementById("menu-landing");
+            menu.classList.toggle("aberto");
+        }
+    </script>
 
 </body>
 </html>
