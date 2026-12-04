@@ -149,7 +149,8 @@
             <td><%= produto.estoque %></td>
             <td><%= produto.iestoque_minimo %></td>
             <td>R$ <%= (parseFloat(produto.valor) || 0).toFixed (2).replace('.',',') %></td>
-            <td><img src="<% produto.imagem %>" alt="Produto" style="width: 3rem; height: 3rem; margin-right: 0.5rem; object-fit: cover;"></td>
+            <!-- <td><img src="<% produto.imagem %>" alt="Produto" style="width: 3rem; height: 3rem; margin-right: 0.5rem; object-fit: cover;"></td> -->
+            <td><img class="imagem-produto" src="<%= produto.imagem %>" style="width: 3rem; height: 3rem; margin-right: 0.5rem; object-fit: cover;"></td>
             <td><%= produto.nome_categoria %></td>
           </tr>
         <% }) %>
