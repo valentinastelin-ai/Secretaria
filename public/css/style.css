@@ -503,6 +503,7 @@ td {
     border-radius: 4px;
     color: #333333;
     outline: none;
+    min-width: 100px;
 }
 
 .input-pesquisa-largo::placeholder {
@@ -512,6 +513,7 @@ td {
 /* Botão vermelho de Buscar */
 .btn-buscar-vermelho {
     background-color: #c90000;
+    /* min-width:50px; */
     color: #ffffff;
     font-weight: bold;
     font-size: 15px;
@@ -521,6 +523,7 @@ td {
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
+
 
 .btn-buscar-vermelho:hover {
     background-color: #990000;
@@ -678,7 +681,7 @@ color: #f8213a;
         width: 95%;
         margin: 20px auto;
     }
-
+    
     .cadastro-produto .linha-form {
         flex-direction: column;
         gap: 20px;
@@ -686,6 +689,9 @@ color: #f8213a;
 
     .cadastro-produto .card-title {
         font-size: 27px;
+    }
+    .btn-buscar-vermelho {
+        padding: 0 10px;
     }
 }
 
