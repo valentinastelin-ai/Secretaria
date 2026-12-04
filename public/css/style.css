@@ -653,6 +653,15 @@ color: #f8213a;
     padding-top: 12px;
 }
 
+.cadastro-categoria .botoes-form {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+    border-top: 1px solid #777777;
+    padding-top: 12px;
+}
+
 .cadastro-produto .link-cancelar {
     background-color: #eeeeee;
     color: #000000;
@@ -701,6 +710,16 @@ color: #f8213a;
     .lista-produtos {
         justify-content: center;
         width: 100%;
+    }
+
+    .cadastro-categoria .botoes-form {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 25px;
+        border-top: 1px solid #777777;
+        padding-top: 12px;
+        flex-direction: column-reverse;
     }
 }
 
@@ -771,14 +790,14 @@ color: #f8213a;
     box-sizing: border-box;
 }
 
-.cadastro-produto .botoes-form {
+/* .cadastro-produto .botoes-form {
     display: flex;
     justify-content: flex-end;
     align-items: center;
     gap: 25px;
     border-top: 1px solid #777;
     padding-top: 12px;
-}
+} */
 
 .cadastro-produto .link-cancelar {
     background: #eee;
