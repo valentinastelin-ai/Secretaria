@@ -22,16 +22,16 @@
                 </select>
             </div>
             <div class="campo">
-    <label for="id_usuario" class="label">Usuário: </label>
-    <select id="id_usuario" name="id_usuario" class="input-form" required>
-        <option value="">Selecione</option>
-        <% usuarios.forEach(usuario => { %>
-            <option value="<%= usuario.id_usuario %>">
-                <%= usuario.usuario || usuario.nome %>
-            </option>
-        <% }) %>
-    </select>
-</div>
+                <label for="id_usuario" class="label">Usuário: </label>
+                <select id="id_usuario" name="id_usuario" class="input-form" required>
+                    <option value="">Selecione</option>
+                    <% usuarios.forEach(usuario => { %>
+                        <option value="<%= usuario.id_usuario %>">
+                            <%= usuario.usuario || usuario.nome %>
+                        </option>
+                    <% }) %>
+                </select>
+            </div>
         </div>
         <div class="linha-form">
             <div class="campo">
