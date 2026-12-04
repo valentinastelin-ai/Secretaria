@@ -15,7 +15,7 @@ const app = express();
 const port = 3000;
 
 const PgStore = require('connect-pg-simple')(session);
-const bd = require('../conexao');
+const bd = require('./conexao');
 app.set('trust proxy', 1);
 app.use(session({
 store: new PgStore({ pool: bd, tableName: 'session',
